@@ -1,5 +1,7 @@
 [Markdown Practice](#Markdown-Practice)
 
+[How to Create a Table](#How-to-Create-a-Table)
+
 
 
 # Markdown Practice 
