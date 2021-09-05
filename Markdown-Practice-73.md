@@ -18,5 +18,17 @@ S.No | Name | Grade | Interest
 
 ## How to Upload an Image
 
+![Are you ready in blue](https://github.com/sixpl/Markdown-Practice-73/blob/main/Are-you-ready-ThinkstockPhotos-476520116.png)
+
+## Link to an Email Address or a Webpage
+
+### Link to a Webpage
+
+My course name is [ECT Content Writing Course](https://ect.co.in/content-writing-courses/)
+
+### Link to an Email
+
+Click on the following link to send an email to me:
+[My email address](mailto:saket@ect.co.in)
 
 
